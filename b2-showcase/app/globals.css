@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-stealth-black: #0a0d10;
+  --color-radar-gray: #1a1f24;
+  --color-titanium-gray: #8ecae6;
+  --color-signal-white: #f5f7fa;
+  --color-warning-amber: #d9a441;
+  --color-engine-glow: #ff8c42;
+
+  --font-orbitron: var(--font-orbitron);
+  --font-rajdhani: var(--font-rajdhani);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-stealth-black);
+    color: var(--color-signal-white);
+  }
+}
+
+/* Custom scrollbar to match the theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-stealth-black);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-titanium-gray);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-radar-gray);
+}
